@@ -379,8 +379,8 @@ tasks:
   clang-format:validate:
     desc: Validate ClangFormat configuration file against its JSON schema
     vars:
-      # Source: https://github.com/SchemaStore/schemastore/blob/master/src/schemas/json/clang-format.json
-      SCHEMA_URL: https://json.schemastore.org/clang-format.json
+      # Source: https://github.com/SchemaStore/schemastore/blob/master/src/schemas/json/clang-format-18.x.json
+      SCHEMA_URL: https://json.schemastore.org/clang-format-18.x.json
       SCHEMA_PATH:
         sh: |
           go tool \
