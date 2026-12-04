@@ -78,7 +78,7 @@ jobs:
         id: download-schema
         uses: carlosperate/download-file-action@v2
         with:
-          # Source: https://github.com/SchemaStore/schemastore/blob/master/src/schemas/json/taskfile.json
+          # Source: https://github.com/go-task/task/blob/main/website/src/public/schema.json
           file-url: https://taskfile.dev/schema.json
           location: ${{ runner.temp }}/taskfile-schema
 
