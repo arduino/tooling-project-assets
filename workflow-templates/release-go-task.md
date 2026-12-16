@@ -23,7 +23,7 @@ Install the [`release-go-task.yml`](release-go-task.yml) GitHub Actions workflow
 Add the tool dependencies by running the following command:
 
 ```text
-go get -tool github.com/go-task/task/v3/cmd/task@v3.44.1
+go get -tool github.com/go-task/task/v3/cmd/task@v3.55.0
 ```
 
 Commit the resulting changes to the `go.mod` and `go.sum` files.
