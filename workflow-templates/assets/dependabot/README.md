@@ -4,9 +4,15 @@ Dependabot can be used to check for outdated action versions used in the reposit
 
 https://docs.github.com/code-security/dependabot/working-with-dependabot/keeping-your-actions-up-to-date-with-dependabot
 
+This is enabled by adding a configuration file to the repository:
+
+https://docs.github.com/code-security/concepts/supply-chain-security/about-the-dependabot-yml-file
+
+An asset configuration file is available for each of the dependency management frameworks used by Arduino Tooling projects.
+
 ## Instructions
 
-Just copy [this `dependabot.yml` file](dependabot.yml) to the `.github/` folder of the target repository (or add the entry if the repository already has a `.github/dependabot.yml`) and everything else is handled automatically.
+Copy the asset `dependabot.yml` file to the `.github/` folder of the target repository (or add the entry if the repository already has a `.github/dependabot.yml`) and everything else is handled automatically.
 
 ### Note
 
@@ -16,7 +22,11 @@ So even when the PRs from Dependabot are not exactly correct, they still have va
 
 Dependabot will automatically close its PR once the workflow has been updated.
 
-## Commit message
+## GitHub Actions Workflows
+
+The asset configuration file is [**here**](../github-actions-workflows/dependabot.yml)
+
+### Commit message
 
 ```
 Configure Dependabot to check for outdated actions used in workflows
@@ -32,7 +42,7 @@ More information:
 https://docs.github.com/code-security/dependabot/working-with-dependabot/keeping-your-actions-up-to-date-with-dependabot
 ```
 
-## PR message
+### PR message
 
 ```Markdown
 Dependabot will periodically check the versions of all actions used in the repository's workflows. If any are found to be outdated, it will submit a pull request to update them.
@@ -43,4 +53,25 @@ So even when the PRs from Dependabot are not exactly correct, they still have va
 
 More information:
 https://docs.github.com/code-security/dependabot/working-with-dependabot/keeping-your-actions-up-to-date-with-dependabot
+```
+
+## Go Modules
+
+The asset configuration file is [**here**](../go/dependabot.yml)
+
+### Commit message
+
+```
+Configure Dependabot to update Go module dependencies
+
+Dependabot will periodically check the project's Go module dependencies for updates. If any are found to be outdated, it
+will submit a pull request to update them.
+```
+
+### PR message
+
+```Markdown
+Dependabot will periodically check the project's Go module dependencies for updates. If any are found to be outdated, it will submit a pull request to update them:
+
+https://docs.github.com/code-security/concepts/supply-chain-security/dependabot-version-updates
 ```

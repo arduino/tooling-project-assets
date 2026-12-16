@@ -451,7 +451,7 @@ tasks:
       # The Dependabot configuration file for the repository.
       DATA_PATH: ".github/dependabot.yml"
       # The asset Dependabot configuration files.
-      ASSETS_DATA_PATH: "workflow-templates/assets/dependabot/**/dependabot.yml"
+      ASSETS_DATA_PATH: "workflow-templates/assets/**/dependabot.yml"
     cmds:
       - |
         wget \

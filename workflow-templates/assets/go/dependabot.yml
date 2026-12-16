@@ -1,0 +1,14 @@
+# See: https://docs.github.com/code-security/concepts/supply-chain-security/about-the-dependabot-yml-file
+version: 2
+
+updates:
+  # Configure updates for outdated Go module dependencies.
+  # Source: https://github.com/arduino/tooling-project-assets/blob/main/workflow-templates/assets/dependabot/README.md
+  - package-ecosystem: gomod
+    directory: /
+    labels:
+      - "topic: dependencies"
+    open-pull-requests-limit: 100
+    schedule:
+      cronjob: 0 13 * * *
+      interval: cron
